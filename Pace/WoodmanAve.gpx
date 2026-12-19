@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Pace" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>Woodman Ave Corridor (Terra Bella St to Nordhoff St)</name>
+    <desc>Approximate test route along Woodman Ave to exercise corridor alerts.</desc>
+  </metadata>
+  <trk>
+    <name>Woodman Ave Southbound</name>
+    <trkseg>
+      <!-- Approximate coordinates; adjust as needed for precise testing -->
+      <!-- Start north of Terra Bella St on Woodman Ave -->
+      <trkpt lat="34.270500" lon="-118.438900"></trkpt>
+      <trkpt lat="34.268800" lon="-118.438900"></trkpt>
+      <!-- Terra Bella St vicinity -->
+      <trkpt lat="34.266900" lon="-118.438900"></trkpt>
+      <trkpt lat="34.264500" lon="-118.438900"></trkpt>
+      <trkpt lat="34.262000" lon="-118.438900"></trkpt>
+      <trkpt lat="34.259500" lon="-118.438900"></trkpt>
+      <trkpt lat="34.257000" lon="-118.438900"></trkpt>
+      <trkpt lat="34.254500" lon="-118.438900"></trkpt>
+      <trkpt lat="34.252000" lon="-118.438900"></trkpt>
+      <trkpt lat="34.249500" lon="-118.438900"></trkpt>
+      <!-- Nordhoff St vicinity (approx) -->
+      <trkpt lat="34.246500" lon="-118.438900"></trkpt>
+      <trkpt lat="34.244500" lon="-118.438900"></trkpt>
+      <trkpt lat="34.242500" lon="-118.438900"></trkpt>
+    </trkseg>
+  </trk>
+</gpx>

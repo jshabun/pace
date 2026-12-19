@@ -9,6 +9,10 @@ import SwiftUI
 
 @main
 struct PaceApp: App {
+    init() {
+        DrivingAlertNotificationManager.shared.configure()
+    }
+
     var body: some Scene {
         WindowGroup {
             ContentView()

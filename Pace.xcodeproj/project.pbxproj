@@ -3,11 +3,12 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 77;
+	objectVersion = 100;
 	objects = {
 
 /* Begin PBXFileReference section */
 		2C6827E42FD94A9200EFCE97 /* Pace.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Pace.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2CEA8A592FDA8F0400F0EDDB /* WoodmanAve.gpx */ = {isa = PBXFileReference; lastKnownFileType = text.xml; name = WoodmanAve.gpx; path = Pace/WoodmanAve.gpx; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -21,10 +22,8 @@
 /* Begin PBXFrameworksBuildPhase section */
 		2C6827E12FD94A9200EFCE97 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
@@ -32,6 +31,7 @@
 		2C6827DB2FD94A9200EFCE97 = {
 			isa = PBXGroup;
 			children = (
+				2CEA8A592FDA8F0400F0EDDB /* WoodmanAve.gpx */,
 				2C6827E62FD94A9200EFCE97 /* Pace */,
 				2C6827E52FD94A9200EFCE97 /* Products */,
 			);
@@ -58,14 +58,10 @@
 			);
 			buildRules = (
 			);
-			dependencies = (
-			);
 			fileSystemSynchronizedGroups = (
 				2C6827E62FD94A9200EFCE97 /* Pace */,
 			);
 			name = Pace;
-			packageProductDependencies = (
-			);
 			productName = Pace;
 			productReference = 2C6827E42FD94A9200EFCE97 /* Pace.app */;
 			productType = "com.apple.product-type.application";
@@ -94,7 +90,7 @@
 			);
 			mainGroup = 2C6827DB2FD94A9200EFCE97;
 			minimizedProjectReferenceProxies = 1;
-			preferredProjectObjectVersion = 77;
+			preferredProjectObjectVersion = 100;
 			productRefGroup = 2C6827E52FD94A9200EFCE97 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -107,25 +103,21 @@
 /* Begin PBXResourcesBuildPhase section */
 		2C6827E22FD94A9200EFCE97 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		2C6827E02FD94A9200EFCE97 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
-		2C6827ED2FD94A9400EFCE97 /* Debug */ = {
+		2C6827ED2FD94A9400EFCE97 /* Debug configuration for PBXProject "Pace" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -189,7 +181,7 @@
 			};
 			name = Debug;
 		};
-		2C6827EE2FD94A9400EFCE97 /* Release */ = {
+		2C6827EE2FD94A9400EFCE97 /* Release configuration for PBXProject "Pace" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -246,7 +238,7 @@
 			};
 			name = Release;
 		};
-		2C6827F02FD94A9400EFCE97 /* Debug */ = {
+		2C6827F02FD94A9400EFCE97 /* Debug configuration for PBXNativeTarget "Pace" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -256,11 +248,13 @@
 				DEVELOPMENT_TEAM = TGD33RHHX2;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Pace uses your location while driving to alert you when you are approaching a speed safety camera corridor.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -278,7 +272,7 @@
 			};
 			name = Debug;
 		};
-		2C6827F12FD94A9400EFCE97 /* Release */ = {
+		2C6827F12FD94A9400EFCE97 /* Release configuration for PBXNativeTarget "Pace" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -288,11 +282,13 @@
 				DEVELOPMENT_TEAM = TGD33RHHX2;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Pace uses your location while driving to alert you when you are approaching a speed safety camera corridor.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -316,19 +312,17 @@
 		2C6827DF2FD94A9200EFCE97 /* Build configuration list for PBXProject "Pace" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				2C6827ED2FD94A9400EFCE97 /* Debug */,
-				2C6827EE2FD94A9400EFCE97 /* Release */,
+				2C6827ED2FD94A9400EFCE97 /* Debug configuration for PBXProject "Pace" */,
+				2C6827EE2FD94A9400EFCE97 /* Release configuration for PBXProject "Pace" */,
 			);
-			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 		2C6827EF2FD94A9400EFCE97 /* Build configuration list for PBXNativeTarget "Pace" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				2C6827F02FD94A9400EFCE97 /* Debug */,
-				2C6827F12FD94A9400EFCE97 /* Release */,
+				2C6827F02FD94A9400EFCE97 /* Debug configuration for PBXNativeTarget "Pace" */,
+				2C6827F12FD94A9400EFCE97 /* Release configuration for PBXNativeTarget "Pace" */,
 			);
-			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
